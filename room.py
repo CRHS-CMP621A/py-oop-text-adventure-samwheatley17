@@ -9,6 +9,7 @@ class room:
         self.relations = []
         self.actions = []
         self.items = []
+        self.character = None
 
     def unlock(self):
         self.locked = False

@@ -3,6 +3,7 @@ from inventory import inventory
 from action import action
 from item import item
 from lib import v2
+from character import enemy
 
 #im used to using vectors from other languages so I made a vec2 lib, probably going to just make
 #a repo for it to reuse it.
@@ -24,6 +25,10 @@ rooms = {
 rooms['kitchen'].addRelation(rooms['livingRoom'])
 rooms['livingRoom'].addRelation(rooms['office'])
 rooms['office'].addRelation(rooms['safe'])
+
+dave = enemy("dave", "a smelly zombie")
+
+rooms['kitchen'].character = dave
 
 inv = inventory()
 key = item("key", "Key")
